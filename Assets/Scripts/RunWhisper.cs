@@ -4,6 +4,7 @@ using Unity.InferenceEngine;
 using System.Text;
 using Unity.Collections;
 using Newtonsoft.Json;
+using UnityEngine.UI;
 
 public class RunWhisper : MonoBehaviour
 {
@@ -12,11 +13,13 @@ public class RunWhisper : MonoBehaviour
 
     public AudioClip audioClip;
 
+    [SerializeField] private Image recordingIndicator;
+
     [Header("scene change")]
     public SceneChange sceneChange;
 
     [Header("Microphone Settings")]
-    public int recordingSeconds = 3;
+    public int recordingSeconds = 2;   // changeed from 3 to 2 seconds
     public int sampleRate = 16000;
 
     const int maxTokens = 100;
@@ -56,13 +59,17 @@ public class RunWhisper : MonoBehaviour
 
     public async void Start()
     {
+        recordingIndicator.color = Color.green; // setting the hearing indicatorto green when the game begins
+
+
+
         SetupWhiteSpaceShifts();
         GetTokens();
 
         decoder1 = new Worker(ModelLoader.Load(audioDecoder1), BackendType.GPUCompute);
         decoder2 = new Worker(ModelLoader.Load(audioDecoder2), BackendType.GPUCompute);
 
-        FunctionalGraph graph = new FunctionalGraph();
+        FunctionalGraph graph = new();
         var input = graph.AddInput(DataType.Float, new DynamicTensorShape(1, 1, 51865));
         var amax = Functional.ArgMax(input, -1, false);
         var selectTokenModel = graph.Compile(amax);
@@ -72,31 +79,64 @@ public class RunWhisper : MonoBehaviour
         spectrogram = new Worker(ModelLoader.Load(logMelSpectro), BackendType.GPUCompute);
 
         outputTokens = new NativeArray<int>(maxTokens, Allocator.Persistent);
-
-        outputTokens[0] = START_OF_TRANSCRIPT;
-        outputTokens[1] = ENGLISH;
-        outputTokens[2] = TRANSCRIBE;
-
-        tokenCount = 3;
-
-        await RecordThenPrepareAudio();
-
-        tokensTensor = new Tensor<int>(new TensorShape(1, maxTokens));
-        ComputeTensorData.Pin(tokensTensor);
-        tokensTensor.Reshape(new TensorShape(1, tokenCount));
-        tokensTensor.dataOnBackend.Upload<int>(outputTokens, tokenCount);
-
         lastToken = new NativeArray<int>(1, Allocator.Persistent);
-        lastToken[0] = NO_TIME_STAMPS;
-        lastTokenTensor = new Tensor<int>(new TensorShape(1, 1), new[] { NO_TIME_STAMPS });
 
-        while (true)
+        // One complete recording and transcription per loop iteration.
+        while (this != null && isActiveAndEnabled)
         {
-            if (!transcribe || tokenCount >= outputTokens.Length - 1)
+            tokenCount = 3;
+            outputString = "";
+            transcribe = false;
+
+            outputTokens[0] = START_OF_TRANSCRIPT;
+            outputTokens[1] = ENGLISH;
+            outputTokens[2] = TRANSCRIBE;
+            lastToken[0] = NO_TIME_STAMPS;
+
+            // Keep tensor creation in the same order as the original working script.
+            await RecordThenPrepareAudio();
+            if (this == null || !isActiveAndEnabled)
+                return;
+            if (!transcribe)
                 return;
 
-            m_Awaitable = InferenceStep();
-            await m_Awaitable;
+            // The previous cycle has finished; replace its token tensors.
+            tokensTensor?.Dispose();
+            lastTokenTensor?.Dispose();
+
+            tokensTensor = new Tensor<int>(new TensorShape(1, maxTokens));
+            ComputeTensorData.Pin(tokensTensor);
+            tokensTensor.Reshape(new TensorShape(1, tokenCount));
+            tokensTensor.dataOnBackend.Upload<int>(outputTokens, tokenCount);
+
+            lastTokenTensor = new Tensor<int>(
+                new TensorShape(1, 1),
+                new[] { NO_TIME_STAMPS }
+            );
+
+            while (transcribe && tokenCount < outputTokens.Length - 1)
+            {
+                await InferenceStep();
+                if (this == null || !isActiveAndEnabled)
+                    return;
+            }
+
+            // Normally CheckSpokenWords is called inside InferenceStep
+            // when Whisper outputs END_OF_TEXT.
+            if (transcribe)
+            {
+                transcribe = false;
+                Debug.LogWarning("Whisper reached the token limit.");
+                if (sceneChange != null)
+                    sceneChange.CheckSpokenWords(outputString);
+            }
+
+            if (this == null || !isActiveAndEnabled)
+                return;
+
+            Debug.Log("Waiting 1 real-time seconds before recording again...");
+            await Awaitable.WaitForSecondsAsync(1f);
+            recordingIndicator.color = Color.green;
         }
     }
 
@@ -123,8 +163,9 @@ public class RunWhisper : MonoBehaviour
         Microphone.End(micName);
 
         Debug.Log("Recording complete. Preparing transcription...");
-
+       
         LoadAudio();
+        recordingIndicator.color = Color.red;
         EncodeAudio();
 
         transcribe = true;
@@ -161,6 +202,8 @@ public class RunWhisper : MonoBehaviour
         }
 
         numSamples = maxSamples;
+        // Release the previous recording input after its transcription has finished.
+        audioInput?.Dispose();
         audioInput = new Tensor<float>(new TensorShape(1, numSamples), data);
     }
 
