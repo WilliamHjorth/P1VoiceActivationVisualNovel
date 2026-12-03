@@ -7,7 +7,7 @@ public static class StoryLoader
     public static TreeNode<StoryScene> LoadStory()
     {
         TextAsset file =
-            Resources.Load<TextAsset>("Story/story (2)");
+            Resources.Load<TextAsset>("Story/visual_novel_story_dialogue_limit");
 
         if (file == null)
         {
