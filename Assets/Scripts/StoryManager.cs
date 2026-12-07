@@ -24,7 +24,7 @@ public class StoryManager : MonoBehaviour
 
     void Start()
     {
-        current = StoryLoader.LoadStory();
+        current = StoryLoader.LoadStory(); 
 
         if (current != null)
             UpdateScene();
@@ -32,7 +32,7 @@ public class StoryManager : MonoBehaviour
 
     public void MakeChoice(int choice)
     {
-        int index = choice - 1;
+        int index = choice - 1; // should just be deleted and fixed in sceneChange this is silly :3
 
 
         Debug.Log("MakeChoice called: " + choice);

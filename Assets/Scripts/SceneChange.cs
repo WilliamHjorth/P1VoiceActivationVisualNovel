@@ -4,11 +4,11 @@ using System.Text.RegularExpressions;
 public class SceneChange : MonoBehaviour
 {
     // Start is called once before the first execution of Update after the MonoBehaviour is created
-    [Header("Scene Change")]
+    [Header("Scene Change")] 
 
     [SerializeField] private StoryManager storyManager;
 
-    public GameObject background;
+    public GameObject background; // preety sure this can just be deleted and is uselesss.
 
 
 
@@ -29,19 +29,19 @@ public class SceneChange : MonoBehaviour
             storyManager.GetChoiceText(2));
 
 
-        Debug.Log("Transcript: [" + lowerTranscript + "]");
+        Debug.Log("Transcript: [" + lowerTranscript + "]"); // debug so we can read what our choices are.
         Debug.Log("Choice 1: [" + choiceText1 + "]");
         Debug.Log("Choice 2: [" + choiceText2 + "]");
         Debug.Log("Choice 3: [" + choiceText3 + "]");
         // Check for keywords in the transcript and do something :3
 
-        if (Regex.IsMatch(lowerTranscript, @"\b(back|Back|go back|Go back)\b"))
+        if (Regex.IsMatch(lowerTranscript, @"\b(back|Back|go back|Go back)\b")) // this is normalized dont need Back and back
         {
             storyManager.GoBack();
         }
-        else if (choiceText1 != "" &&
+        else if (choiceText1 != "" && 
             Regex.IsMatch(lowerTranscript,
-            @"\b" + Regex.Escape(choiceText1) + @"\b"))
+            @"\b" + Regex.Escape(choiceText1) + @"\b")) // != is not equal.
         {
            
             storyManager.MakeChoice(1);
@@ -66,10 +66,10 @@ public class SceneChange : MonoBehaviour
 
     private string NormalizeText(string text)
     {
-        text = (text ?? "").ToLowerInvariant();
+        text = (text ?? "").ToLowerInvariant(); // makes it lowercase.
 
-        text = Regex.Replace(text, @"[^\w\s]", "");
+        text = Regex.Replace(text, @"[^\w\s]", ""); // removes punctuation and special characters, keeping only letters, numbers, and whitespace.
 
-        return Regex.Replace(text, @"\s+", " ").Trim();
+        return Regex.Replace(text, @"\s+", " ").Trim(); //  removes extra whitespace and trims leading/trailing spaces.
     }
 }

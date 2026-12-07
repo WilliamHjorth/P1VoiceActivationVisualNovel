@@ -1468,16 +1468,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "The library smells of withered wet wood\u2026 and mold. Although displaying
-    some stylistically carved bookshelves lining one another, it is otherwise quite
-    rudimentary in its construction, much like the rest of the gymnasium. Morning
-    light seeps in through both the windows and from between some of the more ill-placed
-    planks of the walls. Dust particles dance wildly in the warm light, threatening
-    to flutter my way and clog my sinuses. It is chillier up here than down below,
-    evidently the cold air freely presses itself through the many fissures and chinks
-    in the walls. I shudder slightly and look to Pedro for sympathy\u2026 But instead
-    find Pedro utterly enthralled, eyes beaming at the sight of this shabby attic
-    that the school refers to as a library."
+  m_text: 
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}

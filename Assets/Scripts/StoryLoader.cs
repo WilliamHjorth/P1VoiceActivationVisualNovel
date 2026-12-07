@@ -16,7 +16,7 @@ public static class StoryLoader
         }
 
         StoryFile story =
-            JsonUtility.FromJson<StoryFile>(file.text);
+            JsonUtility.FromJson<StoryFile>(file.text); // Deserialize the JSON into a StoryFile object, whatever that means, bassically takes the json text data, and makes it into a c# object. and make an array of them
 
         if (story == null || story.scenes == null)
         {
@@ -76,15 +76,6 @@ public static class StoryLoader
             Debug.LogError("Missing destination: " + id);
             return null;
         }
-
-        /* Prevent loops or multiple parents.   // changed since we want to have multiple parents.
-        if (!used.Add(id))
-        {
-            Debug.LogError(
-                "Scene used more than once: " + id
-            );
-            return null;
-        }*/
 
         used.Add(id);
 
