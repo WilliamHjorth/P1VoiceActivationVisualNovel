@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 1c341c003eba6e648a31075ca80cb932
+guid: 0b4caae4c0d313f48a4e82605af85def
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 6920672240572643429
-    second: PEDRO - 1;1 (standard pose)_0
+      213: -4722916190847420709
+    second: Button Asset (1)_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: PEDRO - 1;1 (standard pose)_0
+      name: Button Asset (1)_0
       rect:
         serializedVersion: 2
-        x: 206
-        y: 0
-        width: 701
-        height: 1009
+        x: 6
+        y: 121
+        width: 989
+        height: 314
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 5683d3a4cba2b0060800000000000000
-      internalID: 6920672240572643429
+      spriteID: bd6399c5fb4d47eb0800000000000000
+      internalID: -4722916190847420709
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      PEDRO - 1;1 (standard pose)_0: 6920672240572643429
+      Button Asset (1)_0: -4722916190847420709
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

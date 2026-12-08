@@ -13,7 +13,8 @@ public class RunWhisper : MonoBehaviour
 
     public AudioClip audioClip;
 
-    [SerializeField] private Image recordingIndicator;
+    [SerializeField] GameObject recordingIndicator;
+    [SerializeField] GameObject recordingIndicator2;
 
     [Header("scene change")]
     public SceneChange sceneChange;
@@ -59,7 +60,8 @@ public class RunWhisper : MonoBehaviour
 
     public async void Start()
     {
-        recordingIndicator.color = Color.green; // setting the hearing indicatorto green when the game begins
+        recordingIndicator.SetActive(true); 
+        recordingIndicator2.SetActive(false); 
 
 
 
@@ -135,8 +137,9 @@ public class RunWhisper : MonoBehaviour
                 return;
 
             Debug.Log("Waiting 1 real-time seconds before recording again...");
-            await Awaitable.WaitForSecondsAsync(1f);
-            recordingIndicator.color = Color.green;
+            await Awaitable.WaitForSecondsAsync(1f); // this may be optimizable for how long time you wait, since the processesing already is giving wait time. We could remove this
+            recordingIndicator2.SetActive(false);
+            recordingIndicator.SetActive(true);
         }
     }
 
@@ -165,7 +168,8 @@ public class RunWhisper : MonoBehaviour
         Debug.Log("Recording complete. Preparing transcription...");
        
         LoadAudio();
-        recordingIndicator.color = Color.red;
+        recordingIndicator.SetActive(false);
+        recordingIndicator2.SetActive(true);
         EncodeAudio();
 
         transcribe = true;

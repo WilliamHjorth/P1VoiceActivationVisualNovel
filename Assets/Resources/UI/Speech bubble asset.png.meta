@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 8dfa6d9d6175f104380d6dc52f6a0c9a
+guid: 18d48be1ef0075e409ccd14f7a24921f
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 1072071239456008496
-    second: Library_0
+      213: -2080725362023389013
+    second: Speech bubble asset_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Library_0
+      name: Speech bubble asset_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 3840
-        height: 2160
+        x: 132
+        y: 91
+        width: 3573
+        height: 926
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 03920b9bc13c0ee00800000000000000
-      internalID: 1072071239456008496
+      spriteID: ba82371be47cf13e0800000000000000
+      internalID: -2080725362023389013
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Library_0: 1072071239456008496
+      Speech bubble asset_0: -2080725362023389013
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 9a52413b555817048889454473ef8e8f
+guid: ba0fed976e9839d47a08cca66a7011fa
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 6922970961282033092
-    second: YOELLE 1;1 (tsundere pose)_0
+      213: 7907781247128995198
+    second: P1 Game Choice Buttons Assets_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: YOELLE 1;1 (tsundere pose)_0
+      name: P1 Game Choice Buttons Assets_0
       rect:
         serializedVersion: 2
-        x: 360
-        y: 0
-        width: 350
-        height: 991
+        x: 1220
+        y: 967
+        width: 1423
+        height: 454
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4c56f89e865531060800000000000000
-      internalID: 6922970961282033092
+      spriteID: e758e94a5251ebd60800000000000000
+      internalID: 7907781247128995198
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      YOELLE 1;1 (tsundere pose)_0: 6922970961282033092
+      P1 Game Choice Buttons Assets_0: 7907781247128995198
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
