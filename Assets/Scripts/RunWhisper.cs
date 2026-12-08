@@ -20,7 +20,7 @@ public class RunWhisper : MonoBehaviour
     public SceneChange sceneChange;
 
     [Header("Microphone Settings")]
-    public int recordingSeconds = 2;   // changeed from 3 to 2 seconds
+    public int recordingSeconds = 1;   // changeed from 3 to 2 seconds
     public int sampleRate = 16000;
 
     const int maxTokens = 100;
@@ -137,7 +137,10 @@ public class RunWhisper : MonoBehaviour
                 return;
 
             Debug.Log("Waiting 1 real-time seconds before recording again...");
-            await Awaitable.WaitForSecondsAsync(1f); // this may be optimizable for how long time you wait, since the processesing already is giving wait time. We could remove this
+            
+             await Awaitable.WaitForSecondsAsync(1f);
+
+            // this may be optimizable for how long time you wait, since the processesing already is giving wait time. We could remove this
             recordingIndicator2.SetActive(false);
             recordingIndicator.SetActive(true);
         }
@@ -161,7 +164,7 @@ public class RunWhisper : MonoBehaviour
         while (Microphone.GetPosition(micName) <= 0)
             await Awaitable.NextFrameAsync();
 
-        await Awaitable.WaitForSecondsAsync(recordingSeconds);
+         await Awaitable.WaitForSecondsAsync(recordingSeconds); 
 
         Microphone.End(micName);
 

@@ -620,7 +620,7 @@ MonoBehaviour:
   recordingIndicator: {fileID: 710489690}
   recordingIndicator2: {fileID: 966375758}
   sceneChange: {fileID: 519420034}
-  recordingSeconds: 10
+  recordingSeconds: 5
   sampleRate: 16000
   audioDecoder1: {fileID: 5022602860645237092, guid: e5fb39d0c2ccf2d4988f1d7d57b5ccbc, type: 3}
   audioDecoder2: {fileID: 5022602860645237092, guid: 1e16bf53d2ad96b409b2dca59e64e39a, type: 3}
