@@ -2,6 +2,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using TMPro;
 using UnityEngine.UI;
+using System.Collections;
 
 public class StoryManager : MonoBehaviour
 {
@@ -16,6 +17,8 @@ public class StoryManager : MonoBehaviour
     [SerializeField] private GameObject Pedro;
 
     [SerializeField] private GameObject Yoelle;
+
+    [SerializeField] private GameObject FadeIn;
 
     private TreeNode<StoryScene> current;
     private Stack<TreeNode<StoryScene>> history =
@@ -74,6 +77,8 @@ public class StoryManager : MonoBehaviour
         RawImage backgroundImage = backgroundRenderer.GetComponent<RawImage>();
         if (background != null || backgroundImage != null)
         {
+
+            StartCoroutine(Fade());
             backgroundImage.texture = background;
             backgroundRenderer.SetActive(true);
             Debug.Log("background found;");
@@ -137,6 +142,12 @@ public class StoryManager : MonoBehaviour
 
         return false;
     }
+        IEnumerator Fade()
+    {
+       
+        FadeIn.SetActive(true);
+        yield return new WaitForSeconds(2);
+        FadeIn.SetActive(false);
+    }   
 
-    
 }
