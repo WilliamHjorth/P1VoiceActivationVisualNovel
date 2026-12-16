@@ -1,4 +1,4 @@
-/*using System;
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using Unity.VisualScripting;
@@ -25,11 +25,11 @@ public class Scene1 : MonoBehaviour
         
     }
 
-    /*void Start()
+    void Start()
     {
         StartCoroutine(EventStarter());
-    }*/
-/*
+    }
+
     public IEnumerator EventStarter()
     {
         //waits 2 secs and then calls actions removes fade screen and adds ming
@@ -54,4 +54,4 @@ public class Scene1 : MonoBehaviour
         
     }
     
-}*/
+}

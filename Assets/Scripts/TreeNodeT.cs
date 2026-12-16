@@ -12,7 +12,7 @@ public class TreeNode<T>
 
     public TreeNode<T> Parent { get; private set; } // we can set a parent node for our back function.
 
-    public int house;
+
     
     public TreeNode(T value) //Aa constructor for the tree node, we can set the value of the node when we create it.
     {
