@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: dff17812c37315c4b85ed89b45621c09
+guid: 4f3a827f2598fb2408e29c3e550dda19
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -4893347093038584973
-    second: Woods - Night_0
+      213: -6542534029215379456
+    second: Woods-Day_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,7 +100,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Woods - Night_0
+      name: Woods-Day_0
       rect:
         serializedVersion: 2
         x: 0
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 37baeb4beb6571cb0800000000000000
-      internalID: -4893347093038584973
+      spriteID: 00056b9d6ff3435a0800000000000000
+      internalID: -6542534029215379456
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Woods - Night_0: -4893347093038584973
+      Woods-Day_0: -6542534029215379456
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
