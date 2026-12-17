@@ -8,7 +8,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Start the day",
           "next": "scene_001"
         }
       ]
@@ -21,7 +21,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Approach the school",
           "next": "scene_001_page_2"
         }
       ]
@@ -34,7 +34,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Study the wood",
           "next": "scene_001_page_3"
         }
       ]
@@ -47,7 +47,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Inspect the exterior",
           "next": "scene_002"
         }
       ]
@@ -60,7 +60,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Shake off the feeling",
           "next": "scene_002_page_2"
         }
       ]
@@ -73,7 +73,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Listen closely",
           "next": "scene_003"
         }
       ]
@@ -86,7 +86,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Meet the boy",
           "next": "scene_005"
         }
       ]
@@ -101,7 +101,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Introduce myself",
           "next": "scene_006"
         }
       ]
@@ -116,7 +116,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear him out",
           "next": "scene_007"
         }
       ]
@@ -131,7 +131,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Look at Pedro",
           "next": "scene_008"
         }
       ]
@@ -146,7 +146,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Notice his tired eyes",
           "next": "scene_008_page_2"
         }
       ]
@@ -161,7 +161,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear the school history",
           "next": "scene_009"
         }
       ]
@@ -176,7 +176,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Learn about the forest",
           "next": "scene_009_page_2"
         }
       ]
@@ -191,7 +191,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear about the protests",
           "next": "scene_009_page_3"
         }
       ]
@@ -206,7 +206,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "React to the story",
           "next": "scene_010"
         }
       ]
@@ -240,7 +240,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear his answer",
           "next": "scene_014"
         }
       ]
@@ -255,7 +255,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Follow Pedro",
           "next": "scene_017"
         }
       ]
@@ -268,7 +268,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Step inside",
           "next": "scene_017_page_2"
         }
       ]
@@ -294,7 +294,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Look around the hallway",
           "next": "scene_021_page_2"
         }
       ]
@@ -307,7 +307,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Take in the atmosphere",
           "next": "scene_023"
         }
       ]
@@ -322,7 +322,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Listen to Pedro",
           "next": "scene_024"
         }
       ]
@@ -337,7 +337,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Look over",
           "next": "scene_026"
         }
       ]
@@ -352,7 +352,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Meet the girl",
           "next": "scene_026_page_2"
         }
       ]
@@ -367,7 +367,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Notice her expression",
           "next": "scene_027"
         }
       ]
@@ -382,7 +382,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Wait for Pedro",
           "next": "scene_028"
         }
       ]
@@ -397,7 +397,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear his reply",
           "next": "scene_029"
         }
       ]
@@ -412,7 +412,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Listen to Yoelle",
           "next": "scene_030"
         }
       ]
@@ -427,7 +427,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Watch Pedro",
           "next": "scene_031"
         }
       ]
@@ -442,7 +442,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear his explanation",
           "next": "scene_032"
         }
       ]
@@ -457,7 +457,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Watch Yoelle",
           "next": "scene_034"
         }
       ]
@@ -472,7 +472,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Wait for her question",
           "next": "scene_036"
         }
       ]
@@ -506,7 +506,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Let Pedro introduce me",
           "next": "scene_040"
         }
       ]
@@ -521,7 +521,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Look at Yoelle",
           "next": "scene_042"
         }
       ]
@@ -536,7 +536,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear her out",
           "next": "scene_043"
         }
       ]
@@ -551,7 +551,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Ask what she means",
           "next": "scene_045"
         }
       ]
@@ -566,7 +566,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Look to Pedro",
           "next": "scene_046"
         }
       ]
@@ -581,7 +581,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear his warning",
           "next": "scene_047"
         }
       ]
@@ -596,7 +596,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Ask about Victoria",
           "next": "scene_048"
         }
       ]
@@ -611,7 +611,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Wait for an answer",
           "next": "scene_049"
         }
       ]
@@ -626,7 +626,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Listen to Yoelle",
           "next": "scene_050"
         }
       ]
@@ -641,7 +641,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Notice Pedro’s discomfort",
           "next": "scene_051"
         }
       ]
@@ -656,7 +656,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear his explanation",
           "next": "scene_052"
         }
       ]
@@ -671,7 +671,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Try to respond",
           "next": "scene_053"
         }
       ]
@@ -686,7 +686,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Let Pedro speak",
           "next": "scene_054"
         }
       ]
@@ -701,7 +701,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Resume the tour",
           "next": "scene_055"
         }
       ]
@@ -716,7 +716,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Follow Pedro",
           "next": "scene_057"
         }
       ]
@@ -757,7 +757,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Explore the classroom",
           "next": "scene_064"
         }
       ]
@@ -772,7 +772,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear him out",
           "next": "scene_065"
         }
       ]
@@ -787,7 +787,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Notice his impatience",
           "next": "scene_066"
         }
       ]
@@ -802,7 +802,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Follow Pedro",
           "next": "scene_068"
         }
       ]
@@ -828,7 +828,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Inspect the door",
           "next": "scene_072"
         }
       ]
@@ -841,7 +841,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Watch Pedro open it",
           "next": "scene_073"
         }
       ]
@@ -854,7 +854,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Enter the workshop",
           "next": "scene_076"
         }
       ]
@@ -867,7 +867,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Look around the workshop",
           "next": "scene_076_page_2"
         }
       ]
@@ -880,7 +880,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Notice the boy",
           "next": "scene_078"
         }
       ]
@@ -895,7 +895,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Learn its history",
           "next": "scene_078_page_2"
         }
       ]
@@ -910,7 +910,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Meet Ming",
           "next": "scene_078_page_3"
         }
       ]
@@ -925,7 +925,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Watch Ming turn around",
           "next": "scene_079"
         }
       ]
@@ -940,7 +940,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear Ming out",
           "next": "scene_081"
         }
       ]
@@ -955,7 +955,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Listen to Ming",
           "next": "scene_082"
         }
       ]
@@ -970,7 +970,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear his whisper",
           "next": "scene_083"
         }
       ]
@@ -985,7 +985,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Let Pedro explain",
           "next": "scene_084"
         }
       ]
@@ -1000,7 +1000,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Look at Ming",
           "next": "scene_085"
         }
       ]
@@ -1015,7 +1015,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Give him a moment",
           "next": "scene_086"
         }
       ]
@@ -1030,7 +1030,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Give him a moment",
           "next": "scene_087"
         }
       ]
@@ -1064,7 +1064,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Wait for his answer",
           "next": "scene_091"
         }
       ]
@@ -1079,7 +1079,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear Ming out",
           "next": "scene_093"
         }
       ]
@@ -1094,7 +1094,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Examine the figurine",
           "next": "scene_096"
         }
       ]
@@ -1109,7 +1109,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Look more closely",
           "next": "scene_096_page_2"
         }
       ]
@@ -1124,7 +1124,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Admire the craftsmanship",
           "next": "scene_096_page_3"
         }
       ]
@@ -1158,7 +1158,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Watch his reaction",
           "next": "scene_103"
         }
       ]
@@ -1173,7 +1173,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear his reply",
           "next": "scene_104"
         }
       ]
@@ -1188,7 +1188,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Let the silence settle",
           "next": "scene_105"
         }
       ]
@@ -1203,7 +1203,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Listen to Pedro",
           "next": "scene_106"
         }
       ]
@@ -1218,7 +1218,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Head to the library",
           "next": "scene_107"
         }
       ]
@@ -1244,7 +1244,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Climb the stairs",
           "next": "scene_111_page_2"
         }
       ]
@@ -1257,7 +1257,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Enter the library",
           "next": "scene_114"
         }
       ]
@@ -1270,7 +1270,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Look around the library",
           "next": "scene_114_page_2"
         }
       ]
@@ -1283,7 +1283,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Feel the cold",
           "next": "scene_114_page_3"
         }
       ]
@@ -1296,7 +1296,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Look at Pedro",
           "next": "scene_115"
         }
       ]
@@ -1309,7 +1309,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Wait for a response",
           "next": "scene_117"
         }
       ]
@@ -1324,7 +1324,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Call again",
           "next": "scene_118"
         }
       ]
@@ -1339,7 +1339,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Watch his reaction",
           "next": "scene_119"
         }
       ]
@@ -1354,7 +1354,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear his reply",
           "next": "scene_120"
         }
       ]
@@ -1388,7 +1388,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear his answer",
           "next": "scene_125"
         }
       ]
@@ -1403,7 +1403,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Listen to his plans",
           "next": "scene_129"
         }
       ]
@@ -1418,7 +1418,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Let him explain",
           "next": "scene_131"
         }
       ]
@@ -1433,7 +1433,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear about the club",
           "next": "scene_131_page_2"
         }
       ]
@@ -1448,7 +1448,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Let him finish",
           "next": "scene_133"
         }
       ]
@@ -1463,7 +1463,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear his apology",
           "next": "scene_134"
         }
       ]
@@ -1478,7 +1478,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Reassure Pedro",
           "next": "scene_135"
         }
       ]
@@ -1493,7 +1493,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear him out",
           "next": "scene_136"
         }
       ]
@@ -1508,7 +1508,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Reassure him again",
           "next": "scene_137"
         }
       ]
@@ -1523,7 +1523,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Think of a request",
           "next": "scene_138"
         }
       ]
@@ -1538,7 +1538,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Ask about joining",
           "next": "scene_139"
         }
       ]
@@ -1553,7 +1553,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Watch his reaction",
           "next": "scene_140"
         }
       ]
@@ -1568,7 +1568,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear his offer",
           "next": "scene_142"
         }
       ]
@@ -1583,7 +1583,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Let him finish",
           "next": "scene_143"
         }
       ]
@@ -1598,7 +1598,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear his request",
           "next": "scene_145"
         }
       ]
@@ -1613,7 +1613,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Think it over",
           "next": "scene_146"
         }
       ]
@@ -1628,7 +1628,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Respond warmly",
           "next": "scene_147"
         }
       ]
@@ -1643,7 +1643,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Accept his invitation",
           "next": "scene_148"
         }
       ]
@@ -1658,7 +1658,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear the school bell",
           "next": "scene_149"
         }
       ]
@@ -1673,7 +1673,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Time for class",
           "next": "scene_151"
         }
       ]
@@ -1688,7 +1688,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Leave the library",
           "next": "scene_153"
         }
       ]
@@ -1714,7 +1714,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Find my locker",
           "next": "scene_158"
         }
       ]
@@ -1727,7 +1727,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Search my bag",
           "next": "scene_159"
         }
       ]
@@ -1740,7 +1740,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Look behind me",
           "next": "scene_159_page_2"
         }
       ]
@@ -1753,7 +1753,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Inspect the shadow",
           "next": "scene_159_page_3"
         }
       ]
@@ -1766,7 +1766,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Recognize the keychain",
           "next": "scene_160"
         }
       ]
@@ -1779,7 +1779,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Wait for Ming",
           "next": "scene_161"
         }
       ]
@@ -1794,7 +1794,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Watch him emerge",
           "next": "scene_162"
         }
       ]
@@ -1809,7 +1809,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Give him a moment",
           "next": "scene_164"
         }
       ]
@@ -1824,7 +1824,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Ask what he wants",
           "next": "scene_165"
         }
       ]
@@ -1839,7 +1839,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Wait patiently",
           "next": "scene_166"
         }
       ]
@@ -1854,7 +1854,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Look at the carving",
           "next": "scene_167"
         }
       ]
@@ -1869,7 +1869,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Ask about the carving",
           "next": "scene_168"
         }
       ]
@@ -1884,7 +1884,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Watch him relax",
           "next": "scene_169"
         }
       ]
@@ -1899,7 +1899,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear his explanation",
           "next": "scene_171"
         }
       ]
@@ -1914,7 +1914,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Let him finish",
           "next": "scene_172"
         }
       ]
@@ -1929,7 +1929,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear his invitation",
           "next": "scene_173"
         }
       ]
@@ -1944,7 +1944,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Reassure Ming",
           "next": "scene_175"
         }
       ]
@@ -1959,7 +1959,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Watch his reaction",
           "next": "scene_176"
         }
       ]
@@ -1974,7 +1974,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Head to class",
           "next": "scene_177"
         }
       ]
@@ -1987,7 +1987,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Rest my eyes",
           "next": "scene_177_page_2"
         }
       ]
@@ -2000,7 +2000,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Drift off",
           "next": "scene_180"
         }
       ]
@@ -2013,7 +2013,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Wake up",
           "next": "scene_180_page_2"
         }
       ]
@@ -2026,7 +2026,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Look at Yoelle",
           "next": "scene_181"
         }
       ]
@@ -2041,7 +2041,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Look up",
           "next": "scene_182"
         }
       ]
@@ -2056,7 +2056,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear her out",
           "next": "scene_183"
         }
       ]
@@ -2071,7 +2071,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Recall the assignment",
           "next": "scene_184"
         }
       ]
@@ -2086,7 +2086,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Try to respond",
           "next": "scene_185"
         }
       ]
@@ -2101,7 +2101,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear her explanation",
           "next": "scene_186"
         }
       ]
@@ -2116,7 +2116,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Ask her preference",
           "next": "scene_187"
         }
       ]
@@ -2131,7 +2131,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear her answer",
           "next": "scene_189"
         }
       ]
@@ -2146,7 +2146,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear her out",
           "next": "scene_190"
         }
       ]
@@ -2161,7 +2161,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Recall the assignment",
           "next": "scene_191"
         }
       ]
@@ -2176,7 +2176,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Try to respond",
           "next": "scene_192"
         }
       ]
@@ -2191,7 +2191,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear her explanation",
           "next": "scene_193"
         }
       ]
@@ -2206,7 +2206,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Ask her preference",
           "next": "scene_194"
         }
       ]
@@ -2221,7 +2221,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear her answer",
           "next": "scene_195"
         }
       ]
@@ -2236,7 +2236,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Notice her blush",
           "next": "scene_196"
         }
       ]
@@ -2251,7 +2251,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear her plan",
           "next": "scene_197"
         }
       ]
@@ -2266,7 +2266,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Agree to meet",
           "next": "scene_198"
         }
       ]
@@ -2281,7 +2281,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Consider my promises",
           "next": "scene_199_none"
         }
       ]
@@ -2319,7 +2319,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear her plan",
           "next": "scene_204_none"
         }
       ]
@@ -2334,7 +2334,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Follow Yoelle",
           "next": "scene_205_none"
         }
       ]
@@ -2347,7 +2347,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Watch her leave",
           "next": "scene_206_none"
         }
       ]
@@ -2360,7 +2360,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Catch up",
           "next": "scene_207_none"
         }
       ]
@@ -2386,7 +2386,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Look at the trees",
           "next": "scene_211_none"
         }
       ]
@@ -2399,7 +2399,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear about the runes",
           "next": "scene_213_none"
         }
       ]
@@ -2414,7 +2414,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Examine the carvings",
           "next": "scene_214_none"
         }
       ]
@@ -2429,7 +2429,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Question their age",
           "next": "scene_215_none"
         }
       ]
@@ -2444,7 +2444,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear the translation",
           "next": "scene_216_none"
         }
       ]
@@ -2459,7 +2459,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Ask about Huldra",
           "next": "scene_217_none"
         }
       ]
@@ -2474,7 +2474,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Learn about the myth",
           "next": "scene_218_none"
         }
       ]
@@ -2489,7 +2489,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Think about the folklore",
           "next": "scene_219_none"
         }
       ]
@@ -2504,7 +2504,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Take notes",
           "next": "scene_219_none_page_2"
         }
       ]
@@ -2519,7 +2519,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear her out",
           "next": "scene_220_none"
         }
       ]
@@ -2534,7 +2534,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Notice her hesitation",
           "next": "scene_221_none"
         }
       ]
@@ -2549,7 +2549,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Ask what she means",
           "next": "scene_222_none"
         }
       ]
@@ -2564,7 +2564,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Watch her reaction",
           "next": "scene_223_none"
         }
       ]
@@ -2579,7 +2579,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Let her explain",
           "next": "scene_224_none"
         }
       ]
@@ -2594,7 +2594,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Think about Victoria",
           "next": "scene_225_none"
         }
       ]
@@ -2628,7 +2628,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Watch her reaction",
           "next": "scene_230_none"
         }
       ]
@@ -2643,7 +2643,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear her out",
           "next": "scene_231_none"
         }
       ]
@@ -2658,7 +2658,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Ask about the ghost",
           "next": "scene_232_none"
         }
       ]
@@ -2673,7 +2673,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Listen to the sightings",
           "next": "scene_233_none"
         }
       ]
@@ -2688,7 +2688,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Ask about next time",
           "next": "scene_234_none"
         }
       ]
@@ -2703,7 +2703,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear her reply",
           "next": "scene_235_none"
         }
       ]
@@ -2718,7 +2718,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Watch her leave",
           "next": "scene_237_none"
         }
       ]
@@ -2731,7 +2731,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Think about my plans",
           "next": "scene_238_none"
         }
       ]
@@ -2761,7 +2761,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Head to the library",
           "next": "scene_256_y"
         }
       ]
@@ -2774,7 +2774,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Look for Pedro",
           "next": "scene_258_y"
         }
       ]
@@ -2789,7 +2789,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Call his name",
           "next": "scene_259_y"
         }
       ]
@@ -2804,7 +2804,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Watch him flinch",
           "next": "scene_260_y"
         }
       ]
@@ -2819,7 +2819,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Reassure Pedro",
           "next": "scene_262_y"
         }
       ]
@@ -2834,7 +2834,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Offer to help",
           "next": "scene_264_y"
         }
       ]
@@ -2849,7 +2849,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear his instructions",
           "next": "scene_265_y"
         }
       ]
@@ -2864,7 +2864,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Start sorting books",
           "next": "scene_266_y"
         }
       ]
@@ -2879,7 +2879,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Open the box",
           "next": "scene_267_y"
         }
       ]
@@ -2894,7 +2894,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Reassure him",
           "next": "scene_268_y"
         }
       ]
@@ -2909,7 +2909,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear his apology",
           "next": "scene_269_y"
         }
       ]
@@ -2924,7 +2924,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Get back to work",
           "next": "scene_270_y"
         }
       ]
@@ -2939,7 +2939,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Inspect the books",
           "next": "scene_270_y_page_2"
         }
       ]
@@ -2954,7 +2954,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Examine the strange book",
           "next": "scene_271_y"
         }
       ]
@@ -2969,7 +2969,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Ask Pedro for help",
           "next": "scene_272_y"
         }
       ]
@@ -2984,7 +2984,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear his explanation",
           "next": "scene_273_y"
         }
       ]
@@ -2999,7 +2999,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Look for another book",
           "next": "scene_274_y"
         }
       ]
@@ -3014,7 +3014,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Learn about the creatures",
           "next": "scene_275_y"
         }
       ]
@@ -3029,7 +3029,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear about his presentation",
           "next": "scene_275_y_page_2"
         }
       ]
@@ -3044,7 +3044,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Notice his tone",
           "next": "scene_276_y"
         }
       ]
@@ -3059,7 +3059,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Ask about Yoelle",
           "next": "scene_277_y"
         }
       ]
@@ -3074,7 +3074,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear his answer",
           "next": "scene_278_y"
         }
       ]
@@ -3108,7 +3108,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Listen to Pedro",
           "next": "scene_281_y"
         }
       ]
@@ -3123,7 +3123,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear what changed",
           "next": "scene_281_y_page_2"
         }
       ]
@@ -3138,7 +3138,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Learn about her habits",
           "next": "scene_281_y_page_3"
         }
       ]
@@ -3153,7 +3153,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear about her disappearance",
           "next": "scene_281_y_page_4"
         }
       ]
@@ -3168,7 +3168,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Reflect on Victoria",
           "next": "scene_284_y"
         }
       ]
@@ -3183,7 +3183,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Finish sorting books",
           "next": "scene_287_y"
         }
       ]
@@ -3198,7 +3198,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Admire our work",
           "next": "scene_287_y_page_2"
         }
       ]
@@ -3213,7 +3213,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear Pedro out",
           "next": "scene_288_y"
         }
       ]
@@ -3228,7 +3228,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Remember my plans",
           "next": "scene_289_y"
         }
       ]
@@ -3243,7 +3243,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Say goodbye",
           "next": "scene_290_y"
         }
       ]
@@ -3258,7 +3258,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Leave the library",
           "next": "scene_291_y"
         }
       ]
@@ -3271,7 +3271,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Choose who to help",
           "next": "scene_293_y"
         }
       ]
@@ -3297,7 +3297,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Return to my plans",
           "next": "after_school_mpy_woodwork"
         }
       ]
@@ -3333,7 +3333,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear Pedro out",
           "next": "scene_283_y"
         }
       ]
@@ -3348,7 +3348,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Listen to Pedro",
           "next": "scene_283_y_page_2"
         }
       ]
@@ -3363,7 +3363,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Learn about her habits",
           "next": "scene_283_y_page_3"
         }
       ]
@@ -3378,7 +3378,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear about her disappearance",
           "next": "scene_283_y_page_4"
         }
       ]
@@ -3393,7 +3393,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Reflect on Victoria",
           "next": "scene_284_y"
         }
       ]
@@ -3406,7 +3406,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Return to my plans",
           "next": "after_school_my_woodwork"
         }
       ]
@@ -3432,7 +3432,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Head to the library",
           "next": "scene_256_my"
         }
       ]
@@ -3445,7 +3445,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Look for Pedro",
           "next": "scene_258_my"
         }
       ]
@@ -3460,7 +3460,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Call his name",
           "next": "scene_259_my"
         }
       ]
@@ -3475,7 +3475,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Watch him flinch",
           "next": "scene_260_my"
         }
       ]
@@ -3490,7 +3490,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Reassure Pedro",
           "next": "scene_262_my"
         }
       ]
@@ -3505,7 +3505,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Offer to help",
           "next": "scene_264_my"
         }
       ]
@@ -3520,7 +3520,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear his instructions",
           "next": "scene_265_my"
         }
       ]
@@ -3535,7 +3535,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Start sorting books",
           "next": "scene_266_my"
         }
       ]
@@ -3550,7 +3550,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Open the box",
           "next": "scene_267_my"
         }
       ]
@@ -3565,7 +3565,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Reassure him",
           "next": "scene_268_my"
         }
       ]
@@ -3580,7 +3580,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear his apology",
           "next": "scene_269_my"
         }
       ]
@@ -3595,7 +3595,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Get back to work",
           "next": "scene_270_my"
         }
       ]
@@ -3610,7 +3610,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Inspect the books",
           "next": "scene_270_my_page_2"
         }
       ]
@@ -3625,7 +3625,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Examine the strange book",
           "next": "scene_271_my"
         }
       ]
@@ -3640,7 +3640,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Ask Pedro for help",
           "next": "scene_272_my"
         }
       ]
@@ -3655,7 +3655,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear his explanation",
           "next": "scene_273_my"
         }
       ]
@@ -3670,7 +3670,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Look for another book",
           "next": "scene_274_my"
         }
       ]
@@ -3685,7 +3685,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Learn about the creatures",
           "next": "scene_275_my"
         }
       ]
@@ -3700,7 +3700,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear about his presentation",
           "next": "scene_275_my_page_2"
         }
       ]
@@ -3715,7 +3715,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Notice his tone",
           "next": "scene_276_my"
         }
       ]
@@ -3730,7 +3730,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Ask about Yoelle",
           "next": "scene_277_my"
         }
       ]
@@ -3745,7 +3745,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear his answer",
           "next": "scene_278_my"
         }
       ]
@@ -3779,7 +3779,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Listen to Pedro",
           "next": "scene_281_my"
         }
       ]
@@ -3794,7 +3794,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear what changed",
           "next": "scene_281_my_page_2"
         }
       ]
@@ -3809,7 +3809,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Learn about her habits",
           "next": "scene_281_my_page_3"
         }
       ]
@@ -3824,7 +3824,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear about her disappearance",
           "next": "scene_281_my_page_4"
         }
       ]
@@ -3839,7 +3839,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Reflect on Victoria",
           "next": "scene_284_my"
         }
       ]
@@ -3854,7 +3854,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Finish sorting books",
           "next": "scene_287_my"
         }
       ]
@@ -3869,7 +3869,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Admire our work",
           "next": "scene_287_my_page_2"
         }
       ]
@@ -3884,7 +3884,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear Pedro out",
           "next": "scene_288_my"
         }
       ]
@@ -3899,7 +3899,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Remember my plans",
           "next": "scene_289_my"
         }
       ]
@@ -3914,7 +3914,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Say goodbye",
           "next": "scene_290_my"
         }
       ]
@@ -3929,7 +3929,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Leave the library",
           "next": "scene_291_my"
         }
       ]
@@ -3942,7 +3942,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Choose who to help",
           "next": "scene_293_my"
         }
       ]
@@ -3970,7 +3970,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear Pedro out",
           "next": "scene_283_my"
         }
       ]
@@ -3985,7 +3985,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Listen to Pedro",
           "next": "scene_283_my_page_2"
         }
       ]
@@ -4000,7 +4000,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Learn about her habits",
           "next": "scene_283_my_page_3"
         }
       ]
@@ -4015,7 +4015,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear about her disappearance",
           "next": "scene_283_my_page_4"
         }
       ]
@@ -4030,7 +4030,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Reflect on Victoria",
           "next": "scene_284_my"
         }
       ]
@@ -4045,7 +4045,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear about the sightings",
           "next": "scene_242_none"
         }
       ]
@@ -4060,7 +4060,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Ask about next time",
           "next": "scene_243_none"
         }
       ]
@@ -4075,7 +4075,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear her reply",
           "next": "scene_244_none"
         }
       ]
@@ -4090,7 +4090,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Think of a date",
           "next": "scene_245_none"
         }
       ]
@@ -4105,7 +4105,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Let her decide",
           "next": "scene_246_none"
         }
       ]
@@ -4120,7 +4120,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Watch her leave",
           "next": "scene_248_none"
         }
       ]
@@ -4133,7 +4133,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Think about my plans",
           "next": "scene_249_none"
         }
       ]
@@ -4165,7 +4165,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Head to the library",
           "next": "scene_253_none"
         }
       ]
@@ -4178,7 +4178,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Head to the library",
           "next": "scene_256_none"
         }
       ]
@@ -4191,7 +4191,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Look for Pedro",
           "next": "scene_258_none"
         }
       ]
@@ -4206,7 +4206,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Call his name",
           "next": "scene_259_none"
         }
       ]
@@ -4221,7 +4221,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Watch him flinch",
           "next": "scene_260_none"
         }
       ]
@@ -4236,7 +4236,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Reassure Pedro",
           "next": "scene_262_none"
         }
       ]
@@ -4251,7 +4251,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Offer to help",
           "next": "scene_264_none"
         }
       ]
@@ -4266,7 +4266,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear his instructions",
           "next": "scene_265_none"
         }
       ]
@@ -4281,7 +4281,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Start sorting books",
           "next": "scene_266_none"
         }
       ]
@@ -4296,7 +4296,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Open the box",
           "next": "scene_267_none"
         }
       ]
@@ -4311,7 +4311,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Reassure him",
           "next": "scene_268_none"
         }
       ]
@@ -4326,7 +4326,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear his apology",
           "next": "scene_269_none"
         }
       ]
@@ -4341,7 +4341,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Get back to work",
           "next": "scene_270_none"
         }
       ]
@@ -4356,7 +4356,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Inspect the books",
           "next": "scene_270_none_page_2"
         }
       ]
@@ -4371,7 +4371,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Examine the strange book",
           "next": "scene_271_none"
         }
       ]
@@ -4386,7 +4386,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Ask Pedro for help",
           "next": "scene_272_none"
         }
       ]
@@ -4401,7 +4401,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear his explanation",
           "next": "scene_273_none"
         }
       ]
@@ -4416,7 +4416,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Look for another book",
           "next": "scene_274_none"
         }
       ]
@@ -4431,7 +4431,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Learn about the creatures",
           "next": "scene_275_none"
         }
       ]
@@ -4446,7 +4446,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear about his presentation",
           "next": "scene_275_none_page_2"
         }
       ]
@@ -4461,7 +4461,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Notice his tone",
           "next": "scene_276_none"
         }
       ]
@@ -4476,7 +4476,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Ask about Yoelle",
           "next": "scene_277_none"
         }
       ]
@@ -4491,7 +4491,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear his answer",
           "next": "scene_278_none"
         }
       ]
@@ -4525,7 +4525,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Listen to Pedro",
           "next": "scene_281_none"
         }
       ]
@@ -4540,7 +4540,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear what changed",
           "next": "scene_281_none_page_2"
         }
       ]
@@ -4555,7 +4555,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Learn about her habits",
           "next": "scene_281_none_page_3"
         }
       ]
@@ -4570,7 +4570,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear about her disappearance",
           "next": "scene_281_none_page_4"
         }
       ]
@@ -4585,7 +4585,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Reflect on Victoria",
           "next": "scene_284_none"
         }
       ]
@@ -4600,7 +4600,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Finish sorting books",
           "next": "scene_287_none"
         }
       ]
@@ -4615,7 +4615,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Admire our work",
           "next": "scene_287_none_page_2"
         }
       ]
@@ -4630,7 +4630,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear Pedro out",
           "next": "scene_288_none"
         }
       ]
@@ -4645,7 +4645,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Remember my plans",
           "next": "scene_289_none"
         }
       ]
@@ -4660,7 +4660,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Say goodbye",
           "next": "scene_290_none"
         }
       ]
@@ -4675,7 +4675,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Leave the library",
           "next": "scene_291_none"
         }
       ]
@@ -4688,7 +4688,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Choose who to help",
           "next": "scene_293_none"
         }
       ]
@@ -4720,7 +4720,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Follow Yoelle",
           "next": "scene_205_p"
         }
       ]
@@ -4733,7 +4733,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Watch her leave",
           "next": "scene_206_p"
         }
       ]
@@ -4746,7 +4746,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Catch up",
           "next": "scene_207_p"
         }
       ]
@@ -4772,7 +4772,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Look at the trees",
           "next": "scene_211_p"
         }
       ]
@@ -4785,7 +4785,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear about the runes",
           "next": "scene_213_p"
         }
       ]
@@ -4800,7 +4800,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Examine the carvings",
           "next": "scene_214_p"
         }
       ]
@@ -4815,7 +4815,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Question their age",
           "next": "scene_215_p"
         }
       ]
@@ -4830,7 +4830,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear the translation",
           "next": "scene_216_p"
         }
       ]
@@ -4845,7 +4845,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Ask about Huldra",
           "next": "scene_217_p"
         }
       ]
@@ -4860,7 +4860,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Learn about the myth",
           "next": "scene_218_p"
         }
       ]
@@ -4875,7 +4875,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Think about the folklore",
           "next": "scene_219_p"
         }
       ]
@@ -4890,7 +4890,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Take notes",
           "next": "scene_219_p_page_2"
         }
       ]
@@ -4905,7 +4905,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear her out",
           "next": "scene_220_p"
         }
       ]
@@ -4920,7 +4920,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Notice her hesitation",
           "next": "scene_221_p"
         }
       ]
@@ -4935,7 +4935,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Ask what she means",
           "next": "scene_222_p"
         }
       ]
@@ -4950,7 +4950,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Watch her reaction",
           "next": "scene_223_p"
         }
       ]
@@ -4965,7 +4965,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Let her explain",
           "next": "scene_224_p"
         }
       ]
@@ -4980,7 +4980,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Think about Victoria",
           "next": "scene_225_p"
         }
       ]
@@ -5014,7 +5014,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Watch her reaction",
           "next": "scene_230_p"
         }
       ]
@@ -5029,7 +5029,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear her out",
           "next": "scene_231_p"
         }
       ]
@@ -5044,7 +5044,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Ask about the ghost",
           "next": "scene_232_p"
         }
       ]
@@ -5059,7 +5059,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Listen to the sightings",
           "next": "scene_233_p"
         }
       ]
@@ -5074,7 +5074,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Ask about next time",
           "next": "scene_234_p"
         }
       ]
@@ -5089,7 +5089,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear her reply",
           "next": "scene_235_p"
         }
       ]
@@ -5104,7 +5104,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Watch her leave",
           "next": "scene_237_p"
         }
       ]
@@ -5117,7 +5117,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Think about my plans",
           "next": "scene_238_p"
         }
       ]
@@ -5145,7 +5145,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear about the sightings",
           "next": "scene_242_p"
         }
       ]
@@ -5160,7 +5160,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Ask about next time",
           "next": "scene_243_p"
         }
       ]
@@ -5175,7 +5175,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear her reply",
           "next": "scene_244_p"
         }
       ]
@@ -5190,7 +5190,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Think of a date",
           "next": "scene_245_p"
         }
       ]
@@ -5205,7 +5205,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Let her decide",
           "next": "scene_246_p"
         }
       ]
@@ -5220,7 +5220,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Watch her leave",
           "next": "scene_248_p"
         }
       ]
@@ -5233,7 +5233,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Think about my plans",
           "next": "scene_249_p"
         }
       ]
@@ -5259,7 +5259,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Return to my plans",
           "next": "after_school_mp_woodwork"
         }
       ]
@@ -5287,7 +5287,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Follow Yoelle",
           "next": "scene_205_mp"
         }
       ]
@@ -5300,7 +5300,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Watch her leave",
           "next": "scene_206_mp"
         }
       ]
@@ -5313,7 +5313,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Catch up",
           "next": "scene_207_mp"
         }
       ]
@@ -5339,7 +5339,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Look at the trees",
           "next": "scene_211_mp"
         }
       ]
@@ -5352,7 +5352,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear about the runes",
           "next": "scene_213_mp"
         }
       ]
@@ -5367,7 +5367,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Examine the carvings",
           "next": "scene_214_mp"
         }
       ]
@@ -5382,7 +5382,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Question their age",
           "next": "scene_215_mp"
         }
       ]
@@ -5397,7 +5397,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear the translation",
           "next": "scene_216_mp"
         }
       ]
@@ -5412,7 +5412,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Ask about Huldra",
           "next": "scene_217_mp"
         }
       ]
@@ -5427,7 +5427,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Learn about the myth",
           "next": "scene_218_mp"
         }
       ]
@@ -5442,7 +5442,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Think about the folklore",
           "next": "scene_219_mp"
         }
       ]
@@ -5457,7 +5457,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Take notes",
           "next": "scene_219_mp_page_2"
         }
       ]
@@ -5472,7 +5472,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear her out",
           "next": "scene_220_mp"
         }
       ]
@@ -5487,7 +5487,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Notice her hesitation",
           "next": "scene_221_mp"
         }
       ]
@@ -5502,7 +5502,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Ask what she means",
           "next": "scene_222_mp"
         }
       ]
@@ -5517,7 +5517,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Watch her reaction",
           "next": "scene_223_mp"
         }
       ]
@@ -5532,7 +5532,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Let her explain",
           "next": "scene_224_mp"
         }
       ]
@@ -5547,7 +5547,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Think about Victoria",
           "next": "scene_225_mp"
         }
       ]
@@ -5581,7 +5581,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Watch her reaction",
           "next": "scene_230_mp"
         }
       ]
@@ -5596,7 +5596,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear her out",
           "next": "scene_231_mp"
         }
       ]
@@ -5611,7 +5611,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Ask about the ghost",
           "next": "scene_232_mp"
         }
       ]
@@ -5626,7 +5626,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Listen to the sightings",
           "next": "scene_233_mp"
         }
       ]
@@ -5641,7 +5641,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Ask about next time",
           "next": "scene_234_mp"
         }
       ]
@@ -5656,7 +5656,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear her reply",
           "next": "scene_235_mp"
         }
       ]
@@ -5671,7 +5671,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Watch her leave",
           "next": "scene_237_mp"
         }
       ]
@@ -5684,7 +5684,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Think about my plans",
           "next": "scene_238_mp"
         }
       ]
@@ -5712,7 +5712,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear about the sightings",
           "next": "scene_242_mp"
         }
       ]
@@ -5727,7 +5727,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Ask about next time",
           "next": "scene_243_mp"
         }
       ]
@@ -5742,7 +5742,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear her reply",
           "next": "scene_244_mp"
         }
       ]
@@ -5757,7 +5757,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Think of a date",
           "next": "scene_245_mp"
         }
       ]
@@ -5772,7 +5772,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Let her decide",
           "next": "scene_246_mp"
         }
       ]
@@ -5787,7 +5787,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Watch her leave",
           "next": "scene_248_mp"
         }
       ]
@@ -5800,7 +5800,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Think about my plans",
           "next": "scene_249_mp"
         }
       ]
@@ -5828,7 +5828,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear Pedro out",
           "next": "scene_283_none"
         }
       ]
@@ -5843,7 +5843,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Listen to Pedro",
           "next": "scene_283_none_page_2"
         }
       ]
@@ -5858,7 +5858,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Learn about her habits",
           "next": "scene_283_none_page_3"
         }
       ]
@@ -5873,7 +5873,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear about her disappearance",
           "next": "scene_283_none_page_4"
         }
       ]
@@ -5888,7 +5888,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Reflect on Victoria",
           "next": "scene_284_none"
         }
       ]
@@ -5916,7 +5916,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Return to my plans",
           "next": "after_school_m_woodwork"
         }
       ]
@@ -5948,7 +5948,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Follow Yoelle",
           "next": "scene_205_m"
         }
       ]
@@ -5961,7 +5961,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Watch her leave",
           "next": "scene_206_m"
         }
       ]
@@ -5974,7 +5974,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Catch up",
           "next": "scene_207_m"
         }
       ]
@@ -6000,7 +6000,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Look at the trees",
           "next": "scene_211_m"
         }
       ]
@@ -6013,7 +6013,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear about the runes",
           "next": "scene_213_m"
         }
       ]
@@ -6028,7 +6028,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Examine the carvings",
           "next": "scene_214_m"
         }
       ]
@@ -6043,7 +6043,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Question their age",
           "next": "scene_215_m"
         }
       ]
@@ -6058,7 +6058,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear the translation",
           "next": "scene_216_m"
         }
       ]
@@ -6073,7 +6073,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Ask about Huldra",
           "next": "scene_217_m"
         }
       ]
@@ -6088,7 +6088,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Learn about the myth",
           "next": "scene_218_m"
         }
       ]
@@ -6103,7 +6103,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Think about the folklore",
           "next": "scene_219_m"
         }
       ]
@@ -6118,7 +6118,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Take notes",
           "next": "scene_219_m_page_2"
         }
       ]
@@ -6133,7 +6133,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear her out",
           "next": "scene_220_m"
         }
       ]
@@ -6148,7 +6148,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Notice her hesitation",
           "next": "scene_221_m"
         }
       ]
@@ -6163,7 +6163,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Ask what she means",
           "next": "scene_222_m"
         }
       ]
@@ -6178,7 +6178,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Watch her reaction",
           "next": "scene_223_m"
         }
       ]
@@ -6193,7 +6193,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Let her explain",
           "next": "scene_224_m"
         }
       ]
@@ -6208,7 +6208,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Think about Victoria",
           "next": "scene_225_m"
         }
       ]
@@ -6242,7 +6242,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Watch her reaction",
           "next": "scene_230_m"
         }
       ]
@@ -6257,7 +6257,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear her out",
           "next": "scene_231_m"
         }
       ]
@@ -6272,7 +6272,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Ask about the ghost",
           "next": "scene_232_m"
         }
       ]
@@ -6287,7 +6287,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Listen to the sightings",
           "next": "scene_233_m"
         }
       ]
@@ -6302,7 +6302,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Ask about next time",
           "next": "scene_234_m"
         }
       ]
@@ -6317,7 +6317,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear her reply",
           "next": "scene_235_m"
         }
       ]
@@ -6332,7 +6332,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Watch her leave",
           "next": "scene_237_m"
         }
       ]
@@ -6345,7 +6345,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Think about my plans",
           "next": "scene_238_m"
         }
       ]
@@ -6373,7 +6373,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear about the sightings",
           "next": "scene_242_m"
         }
       ]
@@ -6388,7 +6388,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Ask about next time",
           "next": "scene_243_m"
         }
       ]
@@ -6403,7 +6403,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear her reply",
           "next": "scene_244_m"
         }
       ]
@@ -6418,7 +6418,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Think of a date",
           "next": "scene_245_m"
         }
       ]
@@ -6433,7 +6433,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Let her decide",
           "next": "scene_246_m"
         }
       ]
@@ -6448,7 +6448,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Watch her leave",
           "next": "scene_248_m"
         }
       ]
@@ -6461,7 +6461,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Think about my plans",
           "next": "scene_249_m"
         }
       ]
@@ -6487,7 +6487,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Head to the library",
           "next": "scene_256_m"
         }
       ]
@@ -6500,7 +6500,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Look for Pedro",
           "next": "scene_258_m"
         }
       ]
@@ -6515,7 +6515,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Call his name",
           "next": "scene_259_m"
         }
       ]
@@ -6530,7 +6530,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Watch him flinch",
           "next": "scene_260_m"
         }
       ]
@@ -6545,7 +6545,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Reassure Pedro",
           "next": "scene_262_m"
         }
       ]
@@ -6560,7 +6560,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Offer to help",
           "next": "scene_264_m"
         }
       ]
@@ -6575,7 +6575,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear his instructions",
           "next": "scene_265_m"
         }
       ]
@@ -6590,7 +6590,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Start sorting books",
           "next": "scene_266_m"
         }
       ]
@@ -6605,7 +6605,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Open the box",
           "next": "scene_267_m"
         }
       ]
@@ -6620,7 +6620,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Reassure him",
           "next": "scene_268_m"
         }
       ]
@@ -6635,7 +6635,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear his apology",
           "next": "scene_269_m"
         }
       ]
@@ -6650,7 +6650,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Get back to work",
           "next": "scene_270_m"
         }
       ]
@@ -6665,7 +6665,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Inspect the books",
           "next": "scene_270_m_page_2"
         }
       ]
@@ -6680,7 +6680,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Examine the strange book",
           "next": "scene_271_m"
         }
       ]
@@ -6695,7 +6695,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Ask Pedro for help",
           "next": "scene_272_m"
         }
       ]
@@ -6710,7 +6710,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear his explanation",
           "next": "scene_273_m"
         }
       ]
@@ -6725,7 +6725,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Look for another book",
           "next": "scene_274_m"
         }
       ]
@@ -6740,7 +6740,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Learn about the creatures",
           "next": "scene_275_m"
         }
       ]
@@ -6755,7 +6755,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear about his presentation",
           "next": "scene_275_m_page_2"
         }
       ]
@@ -6770,7 +6770,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Notice his tone",
           "next": "scene_276_m"
         }
       ]
@@ -6785,7 +6785,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Ask about Yoelle",
           "next": "scene_277_m"
         }
       ]
@@ -6800,7 +6800,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear his answer",
           "next": "scene_278_m"
         }
       ]
@@ -6834,7 +6834,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Listen to Pedro",
           "next": "scene_281_m"
         }
       ]
@@ -6849,7 +6849,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear what changed",
           "next": "scene_281_m_page_2"
         }
       ]
@@ -6864,7 +6864,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Learn about her habits",
           "next": "scene_281_m_page_3"
         }
       ]
@@ -6879,7 +6879,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear about her disappearance",
           "next": "scene_281_m_page_4"
         }
       ]
@@ -6894,7 +6894,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Reflect on Victoria",
           "next": "scene_284_m"
         }
       ]
@@ -6909,7 +6909,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Finish sorting books",
           "next": "scene_287_m"
         }
       ]
@@ -6924,7 +6924,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Admire our work",
           "next": "scene_287_m_page_2"
         }
       ]
@@ -6939,7 +6939,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear Pedro out",
           "next": "scene_288_m"
         }
       ]
@@ -6954,7 +6954,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Remember my plans",
           "next": "scene_289_m"
         }
       ]
@@ -6969,7 +6969,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Say goodbye",
           "next": "scene_290_m"
         }
       ]
@@ -6984,7 +6984,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Leave the library",
           "next": "scene_291_m"
         }
       ]
@@ -6997,7 +6997,7 @@
       "characters": [],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Choose who to help",
           "next": "scene_293_m"
         }
       ]
@@ -7025,7 +7025,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear Pedro out",
           "next": "scene_283_m"
         }
       ]
@@ -7040,7 +7040,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Listen to Pedro",
           "next": "scene_283_m_page_2"
         }
       ]
@@ -7055,7 +7055,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Learn about her habits",
           "next": "scene_283_m_page_3"
         }
       ]
@@ -7070,7 +7070,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear about her disappearance",
           "next": "scene_283_m_page_4"
         }
       ]
@@ -7085,7 +7085,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Reflect on Victoria",
           "next": "scene_284_m"
         }
       ]
@@ -7100,7 +7100,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Watch Pedro’s reaction",
           "next": "scene_126"
         }
       ]
@@ -7115,7 +7115,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Let him compose himself",
           "next": "scene_127"
         }
       ]
@@ -7130,7 +7130,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear his explanation",
           "next": "scene_128"
         }
       ]
@@ -7145,7 +7145,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Listen to Pedro",
           "next": "scene_129"
         }
       ]
@@ -7160,7 +7160,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Watch Ming’s reaction",
           "next": "scene_100"
         }
       ]
@@ -7175,7 +7175,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear his reply",
           "next": "scene_101"
         }
       ]
@@ -7190,7 +7190,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Give him a moment",
           "next": "scene_105"
         }
       ]
@@ -7205,7 +7205,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Watch his reaction",
           "next": "scene_092"
         }
       ]
@@ -7220,7 +7220,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear his explanation",
           "next": "scene_094"
         }
       ]
@@ -7235,7 +7235,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Look at the figurine",
           "next": "scene_096"
         }
       ]
@@ -7250,7 +7250,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Let Pedro introduce us",
           "next": "scene_041"
         }
       ]
@@ -7265,7 +7265,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Look at Yoelle",
           "next": "scene_042"
         }
       ]
@@ -7280,7 +7280,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Hear Pedro out",
           "next": "scene_015"
         }
       ]
@@ -7295,7 +7295,7 @@
       ],
       "choices": [
         {
-          "text": "Continue",
+          "text": "Follow Pedro",
           "next": "scene_017"
         }
       ]
