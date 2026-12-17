@@ -41,7 +41,7 @@ public class SceneChange : MonoBehaviour
         }
         else if (choiceText1 != "" && 
             Regex.IsMatch(lowerTranscript,
-            @"\b" + Regex.Escape(choiceText1) + @"\b")) // != is not equal.
+            @"\b" + Regex.Escape(choiceText1) + @"|(continue)\b")) // != is not equal.
         {
            
             storyManager.MakeChoice(1);

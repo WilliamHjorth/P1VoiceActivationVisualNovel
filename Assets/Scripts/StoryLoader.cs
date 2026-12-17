@@ -7,7 +7,7 @@ public static class StoryLoader
     public static TreeNode<StoryScene> LoadStory()
     {
         TextAsset file =
-            Resources.Load<TextAsset>("Story/visual_novel_contextual_choises");
+            Resources.Load<TextAsset>("Story/visual_novel_contextual_choices");
 
         if (file == null)
         {

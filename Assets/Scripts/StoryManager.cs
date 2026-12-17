@@ -78,10 +78,14 @@ public class StoryManager : MonoBehaviour
         if (background != null || backgroundImage != null)
         {
 
-            StartCoroutine(Fade());
-            backgroundImage.texture = background;
+            if (backgroundImage.texture != background)
+            {
+                StartCoroutine(Fade());
+                backgroundImage.texture = background;
+            }
             backgroundRenderer.SetActive(true);
             Debug.Log("background found;");
+
         }
         else
         {
